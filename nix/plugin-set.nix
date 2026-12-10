@@ -988,21 +988,21 @@ in rec {
         description = "";
       };
     };
-    pragma = pkgs.vimUtils.buildVimPlugin {
-      pname = "pragma";
-      version = "2024-11-28"; # updated: 2026-06
-      src = pkgs.fetchFromGitHub {
-        owner = "DrKGD";
-        repo = "pragma.nvim";
-        rev = "1f2b4e6f9a567d3852354d9d124e07bd0c19f25b";
-        hash = "sha256-BlaxFUdZzAIyhqvoXHI5bB7Ka01HXDyApcYBFcjkBb0=";
-      };
-      doCheck = false;
-      meta = {
-        homepage = "https://github.com/DrKGD/pragma.nvim";
-        description = "";
-      };
-    };
+    # pragma = pkgs.vimUtils.buildVimPlugin {
+    #   pname = "pragma";
+    #   version = "2024-11-28"; # updated: 2026-06
+    #   src = pkgs.fetchFromGitHub {
+    #     owner = "DrKGD";
+    #     repo = "pragma.nvim";
+    #     rev = "1f2b4e6f9a567d3852354d9d124e07bd0c19f25b";
+    #     hash = "sha256-BlaxFUdZzAIyhqvoXHI5bB7Ka01HXDyApcYBFcjkBb0=";
+    #   };
+    #   doCheck = false;
+    #   meta = {
+    #     homepage = "https://github.com/DrKGD/pragma.nvim";
+    #     description = "";
+    #   };
+    # };
     wrapping-paper = pkgs.vimUtils.buildVimPlugin {
       pname = "wrapping-paper";
       version = "2025-04-02"; # updated: 2026-06

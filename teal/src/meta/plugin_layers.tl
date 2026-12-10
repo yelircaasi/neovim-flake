@@ -10,7 +10,8 @@ local plugins_by_layer: {number:{number:{string}}} = {
 		[ 3] = { "blink", "snacks", "mini" },
 		[ 4] = { "hlslens", "hlsearch", "clever-f.vim" },
 		[ 5] = { "substitute", "nvim-rip-substitute", "spectre", "replacer", "ssr", "renamer", "grug-far", "inc-rename", "muren", "search-replace", "sad" },
-		[ 6] = { "flybuf", "vuffers.nvim", "retrospect", "swm", "nvim_winpick", "windows", "stickybuf", "pragma.nvim" },
+		-- removed pragma
+		[ 6] = { "flybuf", "vuffers.nvim", "retrospect", "swm", "nvim_winpick", "windows", "stickybuf" },
 		[ 7] = { "smart-splits" },
 	},
 	[ 1] = {
